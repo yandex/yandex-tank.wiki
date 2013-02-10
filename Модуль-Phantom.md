@@ -1,5 +1,3 @@
-_[Список модулей](Модули)_
-
 Модуль генератора нагрузки с использованием утилиты phantom.
 
 Секция INI-файла: **[phantom]**
@@ -87,4 +85,5 @@ rps_schedule=const(1,30) line(1,50,2m) const(50,5m)
 Опции, которые действуют только для основной секции: buffered_seconds, writelog, phantom_modules_path, phout_file, config, eta_file, phantom_path
 
 
-  
+_[Список модулей](Модули)_
+
