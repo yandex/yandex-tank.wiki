@@ -1,4 +1,3 @@
-## Phantom
 Модуль генератора нагрузки с использованием утилиты phantom.
 
 Секция INI-файла: **[phantom]**
@@ -53,3 +52,37 @@
   * _phantom_stat_*.log_ - файл посекундной информации о работе phantom
   * _answ_*.log_ - файл детальных запросов/ответов
   * _phantom_*.log_ - внутренний лог работы phantom
+  
+ ### Мульти-стрельбы
+Чтобы сделать несколько стрельб фантомом, достаточно добавить произвольное количество секций c именами phantom-_N_, и использовать в них те же опции что и у основной секции. Результаты всех секций будут читаться одновременно. Мульти-стрельба закончится как только закончится первая из составляющих ее стрельб. Например:
+```ini
+[phantom]
+phantom_path=phantom
+ammofile=data/dummy.ammo
+instances_schedule=line(1,10,1m)
+loop=1
+use_caching=1
+
+[phantom-1]
+uris=/
+        /test
+        /test2
+headers=[Host: www.ya.ru]
+        [Connection: close]
+rps_schedule=const(1,30) line(1,1000,2m) const(1000,5m)
+address=fe80::200:f8ff:fe21:67cf
+port=8080
+ssl=1
+instances=3
+gatling_ip=127.0.0.1 127.0.0.2
+phantom_http_line=123M
+
+[phantom-2]
+uris=/3
+rps_schedule=const(1,30) line(1,50,2m) const(50,5m)
+```
+
+Опции, которые действуют только для основной секции: buffered_seconds, writelog, phantom_modules_path, phout_file, config, eta_file, phantom_path
+
+
+  
