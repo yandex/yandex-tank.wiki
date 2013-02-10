@@ -18,7 +18,7 @@
 Основной способ подачи инструменту информации о необходимых действиях - это INI-файлы. Эти файлы состоят из опций, разбитых на секции. Например:
 ```ini
 [phantom]
-address=target-mulca.targetnets.yandex.ru:8080
+address=target146.load.net:8080
 rps_schedule=const(100,60s)
 
 [autostop]
