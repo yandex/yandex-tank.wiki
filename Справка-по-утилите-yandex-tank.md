@@ -80,7 +80,7 @@ job_name=`pwd`
 Синтаксис ` %(optname)s ` позволяет ссылаться на значение другой опции внутри одной секции. Вкупе с секцией DEFAULT это позволяет избегать дублирования, например, так:
 ```ini
 [DEFAULT]
-host=target202g.load.yandex.net
+host=target12.load.net
 
 [phantom]
 address=%(host)s:8080
