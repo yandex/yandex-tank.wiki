@@ -41,10 +41,10 @@
   * _source_log_prefix_ - префикс, добавляемый к названию класса-читалки исходных данных. По умолчанию: пусто
 
 Опции тюнинга http-модуля phantom:
-  * _phantom_http_line_ 
-  * _phantom_http_field_num_
-  * _phantom_http_field_
-  * _phantom_http_entity_
+  * _phantom_http_line_ - Длина первой строки. Default value - 1K
+  * _phantom_http_field_num_ - Количество заголовков. Default value - 128
+  * _phantom_http_field_ - Размер одного заголовка. Default value - 8K
+  * _phantom_http_entity_ - Размер ответа. Фантом вычитывает не больше указанного объема данных, что следует иметь ввиду; особенно если у вашего сервиса большие ответы. Default value - 8M
 
 Артефакты:
   * _phantom_*.conf_ - сгенерированный файл конфигурации
@@ -86,4 +86,3 @@ rps_schedule=const(1,30) line(1,50,2m) const(50,5m)
 
 
 _[Список модулей](Модули)_
-
