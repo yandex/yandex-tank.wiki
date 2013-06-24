@@ -60,6 +60,7 @@
 [phantom]
 phantom_path=phantom
 ammofile=data/dummy.ammo
+instances=10
 instances_schedule=line(1,10,1m)
 loop=1
 use_caching=1
