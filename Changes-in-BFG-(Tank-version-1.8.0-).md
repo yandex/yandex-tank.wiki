@@ -1,4 +1,4 @@
-BFG was and still is an experimental gun and we striving to improve the experience of working with it. Old version was not as stable as we wanted it to be. You used to include timing measurement code in your test scenarios what was not convenient. There were some other not-cute things. So we are introducing some changes:
+BFG was and still is an experimental gun and we are striving to improve the experience of working with it. Old version was not as stable as we wanted it to be. You used to include timing measurement code in your test scenarios what was not convenient. There were some other not-cute things. So we are introducing some changes:
 
 * your custom gun's shoot function (or scenarios for scenario gun) will now receive a **measuring context** as a parameter instead of results queue (look for an example below)
 
