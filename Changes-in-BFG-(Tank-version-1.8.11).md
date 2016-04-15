@@ -8,6 +8,8 @@ BFG was and still is an experimental gun and we are striving to improve the expe
 
 * BFG will now count busy instances and post that number to data collector
 
+* measuring context will catch all exceptions from your code and set proto code to 500 and net code to 1 in this case
+
 * BFG module name has now first letter capitalized (for the name of consistency): ```yandextank.plugins.Bfg```
 
 You should change your config file a bit:
