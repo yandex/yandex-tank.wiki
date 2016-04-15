@@ -23,7 +23,7 @@ _New config:_
 ```
 [tank]
 plugin_phantom=
-plugin_bfg=yandextank.plugins.bfg
+plugin_bfg=yandextank.plugins.Bfg
 ```
 
 And your scenario code should become more simple now:
