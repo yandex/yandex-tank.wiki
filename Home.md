@@ -2,6 +2,10 @@ Documentation (English): https://yandextank.readthedocs.org/en/latest/
 
 Questions here (Russian, English): [![Gitter](https://badges.gitter.im/Join Chat.svg)](https://gitter.im/yandex/yandex-tank?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+# Links
+
+[How to analyze phout with Python](http://nbviewer.jupyter.org/github/direvius/tank-on-jupyter/blob/master/Analyze%20phout.ipynb)
+
 # News
 ## New major release is on the way
 _15 apr 2016_
