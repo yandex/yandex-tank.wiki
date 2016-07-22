@@ -2,7 +2,7 @@
 
 We are happy to announce a new service for performance analytics: **Overload<sup>𝛃</sup>**. We will store your performance experiments results and show them in graphic and tabular form. Your data will be available at [overload.yandex.net](https://overload.yandex.net).
 
-**Notice:** Overload<sup>𝛃</sup> is at early beta stage. [Contact](mailto:load-public@yandex-team.ru) us to get an invitation.
+**Notice:** Overload<sup>𝛃</sup> is at early beta stage. Register with your github or yandex account and [contact](mailto:load-public@yandex-team.ru) us to get an approve. When you've got an approved account, you'll be able to view public tests and to obtain an API token for your own tests.
 
 [Yandex.Tank](https://github.com/yandex/yandex-tank) is the only supported client by now. If you want JMeter, Yandex.Tank will run it for you.
 
@@ -34,6 +34,10 @@ Well, you have installed Yandex.Tank on your PC or a dedicated load server. The 
 ```
 [tank]
 plugin_overload=yandextank.plugins.Overload
+
+[overload]
+# to obtain a token login to https://overload.yandex.net and click your profile
+token_file=token.txt
 
 [phantom]
 address = [example.com]:80
