@@ -59,4 +59,4 @@ You can delete your data if you want. Be carefull - your tests results are avail
 
 We are hopeful that with the help of Overload you'll find a way to make your service faster and more reliable.
 
-We are looking forward for your feedback via [email](mailto:) or [![Gitter](https://badges.gitter.im/Join Chat.svg)](https://gitter.im/yandex/yandex-tank?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
+We are looking forward for your feedback via [email](mailto:load-public@yandex-team.ru) or [![Gitter](https://badges.gitter.im/Join Chat.svg)](https://gitter.im/yandex/yandex-tank?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
