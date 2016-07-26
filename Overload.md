@@ -25,7 +25,7 @@ Install latest Yandex.Tank from master branch:
 ```
 sudo -H pip install https://api.github.com/repos/yandex/yandex-tank/tarball/master
 ```
-You'll probably need Phanom load generator, so install it from our ppa:
+You'll probably need Phantom load generator, so install it from our ppa:
 ```
 sudo add-apt-repository ppa:yandex-load/main && sudo apt-get update
 sudo apt-get install phantom phantom-ssl
