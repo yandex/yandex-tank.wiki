@@ -10,7 +10,7 @@ First step is installing Yandex.Tank on your load server or PC. We will describe
 
 These are the packages that are required to build different python libraries. Install them with `apt`:
 ```
-sudo apt-get install python-pip build-essential python-dev libffi-dev gfortran
+sudo apt-get install python-pip build-essential python-dev libffi-dev gfortran libssl-dev
 ```
 
 Update your pip:
