@@ -6,7 +6,13 @@ We are happy to announce a new service for performance analytics: **Overload<sup
 
 [Yandex.Tank](https://github.com/yandex/yandex-tank) is the only supported client by now. If you want JMeter, Yandex.Tank will run it for you.
 
-First step is installing Yandex.Tank on your load server or PC. We will describe the installation process for debian-based systems, but we think you can figure it out how to do it on your system of choice (some people run Yandex.Tank on their Macs for example). This installation process is slightly different from the one described in official docs because we need the latest version from github master branch for Overload.
+First step is installing Yandex.Tank on your load server or PC.
+
+One option is to use docker container. Install docker and run this command:
+
+```docker run -v $(pwd):/var/loadtest -v $HOME/.ssh:/home/yandextank/.ssh -it direvius/yandex-tank```
+
+Other option is installing yandex-tank on your machine. We will describe the installation process for debian-based systems, but we think you can figure it out how to do it on your system of choice (some people run Yandex.Tank on their Macs for example). This installation process is slightly different from the one described in official docs because we need the latest version from github master branch for Overload.
 
 These are the packages that are required to build different python libraries. Install them with `apt`:
 ```
