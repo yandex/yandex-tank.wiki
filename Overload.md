@@ -12,7 +12,7 @@ First step is installing Yandex.Tank on your load server or PC.
 
 One option is to use docker container. Install docker, create a config file (see [below](#pip-based-installation)) and run this command:
 
-```docker run -v $(pwd):/var/loadtest -v $HOME/.ssh:/home/yandextank/.ssh -it direvius/yandex-tank```
+```docker run -v $(pwd):/var/loadtest -v $HOME/.ssh:/root/.ssh -it direvius/yandex-tank```
 
 ## PIP-based installation
 
