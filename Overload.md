@@ -8,7 +8,7 @@ We are happy to announce a new service for performance analytics: **Overload<sup
 
 First step is installing Yandex.Tank on your load server or PC.
 
-One option is to use docker container. Install docker and run this command:
+One option is to use docker container. Install docker, create a config file (see below) and run this command:
 
 ```docker run -v $(pwd):/var/loadtest -v $HOME/.ssh:/home/yandextank/.ssh -it direvius/yandex-tank```
 
