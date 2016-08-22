@@ -36,7 +36,7 @@ You'll probably need Phantom load generator, so install it from our ppa:
 sudo add-apt-repository ppa:yandex-load/main && sudo apt-get update
 sudo apt-get install phantom phantom-ssl
 ```
-Well, you have installed Yandex.Tank on your PC or a dedicated load server. The next step is making your first config. It's just a simple .ini file, so create one. Let's call it load.ini for example.
+Well, you have installed Yandex.Tank on your PC or a dedicated load server. The next step is making your first config. It's just a simple .ini file, so create one. Let's call it **load.ini** -- this is the default config filename for Yandex.Tank.
 ```
 [tank]
 plugin_overload=yandextank.plugins.Overload
