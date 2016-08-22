@@ -8,9 +8,13 @@ We are happy to announce a new service for performance analytics: **Overload<sup
 
 First step is installing Yandex.Tank on your load server or PC.
 
+## Docker-based installation
+
 One option is to use docker container. Install docker, create a config file (see below) and run this command:
 
 ```docker run -v $(pwd):/var/loadtest -v $HOME/.ssh:/home/yandextank/.ssh -it direvius/yandex-tank```
+
+## PIP-based installation
 
 Other option is installing yandex-tank on your machine. We will describe the installation process for debian-based systems, but we think you can figure it out how to do it on your system of choice (some people run Yandex.Tank on their Macs for example). This installation process is slightly different from the one described in official docs because we need the latest version from github master branch for Overload.
 
@@ -36,6 +40,9 @@ You'll probably need Phantom load generator, so install it from our ppa:
 sudo add-apt-repository ppa:yandex-load/main && sudo apt-get update
 sudo apt-get install phantom phantom-ssl
 ```
+
+## Running your tests
+
 Well, you have installed Yandex.Tank on your PC or a dedicated load server. The next step is making your first config. It's just a simple .ini file, so create one. Let's call it **load.ini** -- this is the default config filename for Yandex.Tank.
 ```
 [tank]
