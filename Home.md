@@ -6,6 +6,8 @@ Questions here (Russian, English): [![Gitter](https://badges.gitter.im/Join Chat
 
 [How to analyze phout with Python](http://nbviewer.jupyter.org/github/direvius/tank-on-jupyter/blob/master/Analyze%20phout.ipynb)
 
+[Vagrant environment by Dmitry Porozhnyakov](https://github.com/c3037/yandex-tank)
+
 # News
 ## New major release is on the way
 _15 apr 2016_
