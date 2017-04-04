@@ -46,7 +46,7 @@ sudo apt-get install phantom phantom-ssl
 Well, you have installed Yandex.Tank on your PC or a dedicated load server. The next step is making your first config. It's just a simple .ini file, so create one. Let's call it **load.ini** -- this is the default config filename for Yandex.Tank.
 ```
 [tank]
-plugin_overload=yandextank.plugins.DataUploader overload
+plugin_uploader=yandextank.plugins.DataUploader overload
 
 [overload]
 # to obtain a token login to https://overload.yandex.net and click your profile
